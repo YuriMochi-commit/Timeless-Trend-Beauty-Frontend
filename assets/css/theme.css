@@ -1,0 +1,48 @@
+/* Timeless Trends Beauty - shared theme. Loaded after style.css */
+:root{--ttb-ink:#2d1f2b;--ttb-plum:#6d2e5b;--ttb-rose:#c4567a;--ttb-blush:#fdf1f3;--ttb-line:#f0dde2;--ttb-radius:18px;
+  --primary-color:#6d2e5b;--secondary-color:#c4567a;--btn-color:#6d2e5b;--btn-hover-color:#c4567a;--hover:#c4567a;--swiper-theme-color:#c4567a}
+body{background:linear-gradient(180deg,var(--ttb-blush),#fff 420px) no-repeat;background-color:#fff;animation:none;color:#5d4f5a;font-family:'Roboto',system-ui,sans-serif;line-height:1.7}
+h1,h2,h3,h4,h5,h6{color:var(--ttb-ink);font-family:'Lexend Deca',system-ui,sans-serif}
+img{max-width:100%}
+/* navigation */
+.ttb-header{position:sticky;top:0;z-index:1030;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--ttb-line)}
+.ttb-header .navbar-brand img{height:38px;width:auto}
+.ttb-header .nav-link{color:var(--ttb-ink)!important;font-weight:500;padding:.6rem .8rem!important}
+.ttb-header .nav-link:hover,.ttb-header .nav-link.active{color:var(--ttb-rose)!important}
+.ttb-header .dropdown-menu{border:1px solid var(--ttb-line);border-radius:14px;box-shadow:0 16px 40px rgba(109,46,91,.14);padding:.5rem}
+.ttb-header .dropdown-item{border-radius:8px;padding:.45rem .8rem}
+.ttb-header .dropdown-item:hover{background:var(--ttb-blush);color:var(--ttb-plum)}
+.ttb-search{position:relative;min-width:200px}
+.ttb-search input{border-radius:999px;border-color:var(--ttb-line)}
+.ttb-results{position:absolute;right:0;left:0;top:calc(100% + 6px);z-index:1040;max-height:320px;overflow:auto;background:#fff;border:1px solid var(--ttb-line);border-radius:14px;box-shadow:0 16px 40px rgba(109,46,91,.14);list-style:none;margin:0;padding:.4rem}
+.ttb-results a{display:block;padding:.45rem .8rem;border-radius:8px;color:var(--ttb-ink)}
+.ttb-results a:hover,.ttb-results a:focus{background:var(--ttb-blush)}
+.ttb-results .empty{padding:.45rem .8rem}
+/* buttons, forms */
+.btn{border-radius:999px;font-weight:500}
+.btn-primary,.btn-dark,.btn-login{background:var(--ttb-plum)!important;border-color:var(--ttb-plum)!important;color:#fff!important}
+.btn-primary:hover,.btn-dark:hover,.btn-login:hover{background:var(--ttb-rose)!important;border-color:var(--ttb-rose)!important}
+.form-control,.form-select{border-radius:12px}
+.form-control:focus,.form-select:focus{border-color:var(--ttb-rose);box-shadow:0 0 0 .2rem rgba(196,86,122,.18)}
+/* cards and images */
+main .card{border:1px solid var(--ttb-line);border-radius:var(--ttb-radius);overflow:hidden;box-shadow:0 8px 28px rgba(109,46,91,.07)}
+.courses.card{height:100%;transition:transform .25s,box-shadow .25s}
+.courses.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(109,46,91,.16)}
+.courses .img-box{aspect-ratio:3/4;overflow:hidden;cursor:zoom-in}
+.courses .img-box img{width:100%;height:100%;object-fit:cover}
+main img.img-thumbnail{object-fit:cover}
+.swiper-slide{height:auto}
+/* BMI */
+.ttb-panel{background:#fff;border:1px solid var(--ttb-line);border-radius:var(--ttb-radius);padding:1.5rem;height:100%;box-shadow:0 8px 28px rgba(109,46,91,.07)}
+/* image viewer */
+.ttb-viewer{position:fixed;inset:0;z-index:2000;background:rgba(30,15,28,.88);display:flex;align-items:center;justify-content:center;padding:2rem;cursor:zoom-out}
+.ttb-viewer img{max-height:100%;border-radius:14px}
+/* footer */
+.ttb-footer{background:var(--ttb-ink);color:#e8d9e2;margin-top:4rem;padding:3rem 0 1.25rem}
+.ttb-footer h5,.ttb-footer strong{color:#fff}
+.ttb-footer a{color:#e8d9e2;display:inline-block;padding:.15rem 0}
+.ttb-footer a:hover{color:#f3a9be}
+@media (max-width:991px){.ttb-search{margin:.5rem 0 1rem}#myCarousel .carousel-caption{position:static;padding:1.5rem}}
+@media (max-width:767px){main .card[style]{width:92%!important;margin-left:4%!important}main .card img{margin-left:auto!important;margin-right:auto!important;display:block}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.ttb-header .btn{white-space:nowrap}
